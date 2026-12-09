@@ -1,0 +1,1 @@
+Käytin Copilotia ideointiin, mitä autokoulun sivuilla voisi olla. Käytin sitä myös suunnitelman tekemiseen, mutta sieltä tuli aivan liikaa asiaa ja hieman asian vierestä, poimin sieltä hyviä juttuja ja jätin paljon pois sekä lisäsin omia juttuja. Lisäksi käytin sitä apuna html:ien rakentamisessa.
